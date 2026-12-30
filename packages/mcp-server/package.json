@@ -1,0 +1,43 @@
+{
+  "author": "Deskline LLC <aidansowa@deskline.dev>",
+  "bin": {
+    "deskline-quickbooks-desktop-mcp": "src/stdio.js"
+  },
+  "dependencies": {
+    "deskline-quickbooks-desktop": "file:../.."
+  },
+  "description": "MCP server for the Deskline QuickBooks Desktop API. Runs locally over stdio or HTTP and executes calls through the Deskline API with your Deskline API key.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://deskline.dev",
+  "keywords": [
+    "quickbooks",
+    "quickbooks-desktop",
+    "quickbooks-enterprise",
+    "qbd",
+    "mcp",
+    "model-context-protocol",
+    "deskline"
+  ],
+  "license": "Apache-2.0",
+  "main": "src/index.js",
+  "name": "deskline-quickbooks-desktop-mcp",
+  "repository": {
+    "directory": "packages/mcp-server",
+    "type": "git",
+    "url": "git+https://github.com/deskline-dev/quickbooks-desktop-node.git"
+  },
+  "scripts": {
+    "start": "node src/stdio.js",
+    "start:http": "node src/http.js",
+    "test": "npm --prefix ../.. run build && node --test tests/server.test.js"
+  },
+  "type": "commonjs",
+  "version": "0.1.0"
+}

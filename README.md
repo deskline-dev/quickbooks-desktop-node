@@ -28,6 +28,11 @@ writes. Sign-in is OAuth in the browser, so no API key is copied into
 the AI tool. QuickBooks Desktop and the Web Connector must be running
 on the connected computer.
 
+This repository also carries the MCP server package at
+[packages/mcp-server](packages/mcp-server), for running the same
+tool surface yourself over stdio or HTTP with your own Deskline API
+key.
+
 ## Installation
 
 ```sh
