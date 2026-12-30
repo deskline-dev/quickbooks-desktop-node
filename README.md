@@ -13,7 +13,7 @@ holds right now.
 
 This repository is the Deskline **Node.js** library, for server-side
 TypeScript and JavaScript. For Python, see
-[quickbooks-desktop-python](https://github.com/aidansowa/quickbooks-desktop-python).
+[quickbooks-desktop-python](https://github.com/deskline-dev/quickbooks-desktop-python).
 
 ## MCP server
 
