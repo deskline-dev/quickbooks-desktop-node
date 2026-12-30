@@ -1,0 +1,54 @@
+{
+  "name": "deskline-quickbooks-desktop",
+  "version": "0.1.0",
+  "description": "TypeScript client for the Deskline QuickBooks Desktop API: real-time records, reports, and hosted connect for QuickBooks Desktop and Enterprise.",
+  "author": "Deskline LLC <aidansowa@deskline.dev>",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aidansowa/quickbooks-desktop-node.git"
+  },
+  "homepage": "https://deskline.dev",
+  "keywords": [
+    "quickbooks",
+    "quickbooks-desktop",
+    "quickbooks-enterprise",
+    "qbd",
+    "qbdt",
+    "qbe",
+    "qbwebconnector",
+    "quickbooks-api",
+    "quickbooks-sync",
+    "typescript",
+    "mcp"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "api.md",
+    "openapi.json",
+    "CHANGELOG.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/client.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.6",
+    "typescript": "5.8.3"
+  }
+}
